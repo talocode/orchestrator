@@ -1,0 +1,20 @@
+{
+  "name": "@talocode/orchestrator",
+  "version": "0.1.0",
+  "description": "Local multi-agent orchestrator. Shared state, spend policy, and handoffs across SearchLane, Agent Browser, MemoryLane, Codra, and the wallet.",
+  "type": "module",
+  "bin": {
+    "talocode-orchestrator": "./bin/orchestrator.mjs"
+  },
+  "exports": {
+    ".": "./src/run.mjs"
+  },
+  "files": ["bin", "src", "README.md"],
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "publishConfig": { "access": "public" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/talocode/orchestrator.git"
+  }
+}
